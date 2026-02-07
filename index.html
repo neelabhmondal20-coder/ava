@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Week for Ava ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle, #6b0f1a, #2b0006);
+  color: #fff;
+  overflow: hidden;
+}
+.slide {
+  display: none;
+  height: 100vh;
+  width: 100vw;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  text-align: center;
+  animation: fade 0.8s ease;
+  z-index: 2;
+  position: relative;
+}
+.slide.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.blur {
+  filter: blur(8px);
+  pointer-events: none;
+  user-select: none;
+}
+.unlock-msg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5em;
+  color: #ffd1dc;
+  text-shadow: 0 0 12px #ff4d6d;
+  text-align: center;
+  z-index: 10;
+}
+h1 { margin-bottom: 20px; font-size: 2.2em; text-shadow: 0 0 15px rgba(255,100,120,0.6); }
+p { max-width: 720px; font-size: 1.05em; line-height: 1.6; margin: 8px 0; }
+
+.controls {
+  position: fixed; bottom: 25px; width: 100%;
+  display: flex; justify-content: space-between;
+  padding: 0 30px; box-sizing: border-box; z-index: 5;
+}
+button {
+  background: #ff4d6d; border: none;
+  padding: 10px 22px; border-radius: 25px;
+  font-size: 1em; cursor: pointer; color: #fff;
+  box-shadow: 0 0 12px rgba(255,77,109,0.6);
+}
+button:hover { background: #ff6f91; }
+
+@keyframes fade { from {opacity:0; transform:scale(0.95);} to {opacity:1; transform:scale(1);} }
+
+.heart { position:absolute; bottom:-30px; color:rgba(255,182,193,0.8); font-size:18px;
+animation:floatUp linear forwards; pointer-events:none; z-index:1;}
+@keyframes floatUp { from {transform:translateY(0) rotate(0deg); opacity:1;} to {transform:translateY(-120vh) rotate(360deg); opacity:0;} }
+
+.petal { position:absolute; top:-30px; color:rgba(255,120,140,0.6); font-size:16px;
+animation:fall linear forwards; pointer-events:none; z-index:1; }
+@keyframes fall { from {transform:translateY(0) rotate(0deg); opacity:1;} to {transform:translateY(120vh) rotate(360deg); opacity:0;} }
+</style>
+</head>
+<body>
+
+<!-- SLIDES -->
+<div class="slide">
+  <div class="unlock-msg" id="unlock0"></div>
+  <div class="content">
+    <h1>❤️ Hey Ava ❤️</h1>
+    <p>This is the first time I’m doing something like this.</p>
+    <p>I know you’ve had a tough week.</p>
+    <p>But you can always count on me. I’m always there for you.</p>
+    <p>This is something small I made for you.</p>
+    <p>I know I’m limited because of the distance, but I really hope you like it.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock1"></div>
+  <div class="content">
+    <h1>🌹 Rose Day</h1>
+    <p>Happy Rose Day Amrita.</p>
+    <p>I hope you’re doing a little better than before. I know things have been tough lately, and I’ve genuinely been worried about you.</p>
+    <p>You matter a lot to me. You’re strong and passionate, and even when things aren’t easy, you keep going.</p>
+    <p>Everything you’re going through right now is shaping you into the person you’re meant to be.</p>
+    <p>And once this distance is finally over, I’ll be right there beside you.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock2"></div>
+  <div class="content">
+    <h1>💍 Propose Day</h1>
+    <p>Well, I’ve already proposed and I’ve got my answer too, so I’ll keep this simple.</p>
+    <p>I love you. Truly.</p>
+    <p>I love talking to you, spending time with you, and sharing everything. From meaningful conversations to random, slightly weird ones.</p>
+    <p>It just feels easy with you. And honestly, we have more in common than we don’t.</p>
+    <p>Please take care of your health. And whenever you feel low, talk to me. I’m always here.</p>
+    <p>I love you, and I’m not going anywhere. So yeah… you’re kind of stuck with me now.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock3"></div>
+  <div class="content">
+    <h1>🍫 Chocolate Day</h1>
+    <p>Happy Chocolate Day Amrita.</p>
+    <p>This one isn’t really about chocolates. I just hope things are slowly getting better for you.</p>
+    <p>You’ve been really strong through everything, and you genuinely deserve appreciation for that.</p>
+    <p>Take it easy and don’t be too hard on yourself. You’re doing better than you think.</p>
+    <p>Things may take time, but they will get better. I truly believe that.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock4"></div>
+  <div class="content">
+    <h1>🧸 Teddy Day</h1>
+    <p>Happy Teddy Day Amrita!</p>
+    <p>Well, I’ve already given you one. The Kuromi you love so much. And that’s just the beginning.</p>
+    <p>You’ll definitely have a whole army of teddies, don’t worry about that.</p>
+    <p>I can already imagine a room just for them.</p>
+    <p>And I can’t wait to keep adding to that collection, one teddy at a time.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock5"></div>
+  <div class="content">
+    <h1>🤝 Promise Day</h1>
+    <p>I guess I’ve already made quite a few promises to you, and I truly mean every one of them.</p>
+    <p>I promise to always be honest with you.</p>
+    <p>I’ll be there when things feel rough or overwhelming.</p>
+    <p>And I’ll stand by you whenever you need support.</p>
+    <p>I promise to love you and take care of you.</p>
+    <p>Forever.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock6"></div>
+  <div class="content">
+    <h1>🤗 Hug Day</h1>
+    <p>Happy Hug Day Amrita.</p>
+    <p>I really wish I could hug you today and comfort you through these tough times. You genuinely need it.</p>
+    <p>But for now, take my virtual hug 🤗</p>
+    <p>Until I can actually hug you in person, take this as a reminder that you’re not alone.</p>
+    <p>You have me, and I’m always here, always ready to listen to you.</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="unlock-msg" id="unlock7"></div>
+  <div class="content">
+    <h1>Kiss Day</h1>
+    <p>Honestly, I don’t really know what to write for this one.</p>
+    <p>I did make something separate for tomorrow too. It’s a special day. A new beginning.</p>
+    <p>As for today, let’s just say there’s still a lot for us to discover and figure out together.</p>
+    <p>Okay yeah… now I’m feeling a little embarrassed, so I’ll stop here.</p>
+  </div>
+</div>
+
+<div class="controls">
+  <button id="prevBtn">⬅ Prev</button>
+  <button id="nextBtn">Next ➡</button>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+const slideDates = [
+  new Date(2026,1,6,0,0),
+  new Date(2026,1,7,0,0),
+  new Date(2026,1,8,0,0),
+  new Date(2026,1,9,0,0),
+  new Date(2026,1,10,0,0),
+  new Date(2026,1,11,0,0),
+  new Date(2026,1,12,0,0),
+  new Date(2026,1,13,0,0)
+];
+
+let index = 0;
+let countdownInterval;
+
+function showSlide(i){
+  slides.forEach(s => s.classList.remove('active'));
+  slides[i].classList.add('active');
+  prevBtn.disabled = (i===0);
+  nextBtn.disabled = (i>=slides.length-1);
+  updateUnlockMessage(i);
+  burstHearts();
+}
+
+function updateUnlockMessage(i){
+  const msgDiv = document.getElementById(`unlock${i}`);
+  const contentDiv = slides[i].querySelector('.content');
+  clearInterval(countdownInterval);
+
+  function updateTimer(){
+    const now = new Date();
+    if(now < slideDates[i]){
+      contentDiv.classList.add('blur');
+      const diff = slideDates[i] - now;
+      const hrs = Math.floor(diff/1000/60/60);
+      const mins = Math.floor((diff/1000/60)%60);
+      const secs = Math.floor((diff/1000)%60);
+      msgDiv.textContent = `Unlocks in ${hrs}h ${mins}m ${secs}s`;
+    } else {
+      contentDiv.classList.remove('blur');
+      msgDiv.textContent = '';
+    }
+  }
+
+  updateTimer(); // immediate call to avoid 1s delay
+  countdownInterval = setInterval(updateTimer, 1000);
+}
+
+prevBtn.addEventListener('click', ()=>{ if(index>0){ index--; showSlide(index); }});
+nextBtn.addEventListener('click', ()=>{ if(index<slides.length-1){ index++; showSlide(index); }});
+
+window.onload = ()=>{
+  index = 0; // always start at first slide
+  showSlide(index);
+  setInterval(createHeart, 800);
+  setInterval(createPetal, 1200);
+  burstHearts();
+};
+
+function burstHearts(){ for(let i=0;i<20;i++) createHeart(); }
+function createHeart(){
+  const heart = document.createElement('div');
+  heart.className='heart';
+  heart.innerText='❤️';
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.animationDuration = 4 + Math.random()*3 + 's';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),8000);
+}
+function createPetal(){
+  const petal=document.createElement('div');
+  petal.className='petal';
+  petal.innerText='🌸';
+  petal.style.left=Math.random()*100+'vw';
+  petal.style.animationDuration = 5 + Math.random()*4 + 's';
+  document.body.appendChild(petal);
+  setTimeout(()=>petal.remove(),9000);
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
